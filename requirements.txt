@@ -1,0 +1,9 @@
+date-fns
+react-hot-toast
+recharts
+swr
+lucide-react
+papaparse
+react-markdown
+react-markdown
+react-icons
